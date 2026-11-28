@@ -12,7 +12,7 @@ first time it is needed and keeps it.
 
 Made with [VOICEVOX](https://voicevox.hiroshiba.jp/):
 
-- Goblin: VOICEVOX:ずんだもん
+- Goblin: VOICEVOX:栗田まろん
 - Knight: VOICEVOX:†聖騎士 紅桜†
 - Witch: VOICEVOX:九州そら
 - Wizard: VOICEVOX:麒ヶ島宗麟
